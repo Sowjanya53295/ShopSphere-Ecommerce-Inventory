@@ -1,0 +1,381 @@
+﻿/* SHOPSPHERE ADMIN DASHBOARD - NAVY & ORANGE */
+
+.admin-page {
+  max-width: 1500px;
+  margin: 0 auto;
+  padding: 45px 5%;
+  min-height: 75vh;
+  color: #17233b;
+}
+
+.admin-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 32px;
+}
+
+.admin-eyebrow {
+  color: #ea580c;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.8px;
+  margin-bottom: 9px;
+}
+
+.admin-header h1 {
+  font-size: 34px;
+  color: #172554;
+  margin-bottom: 9px;
+}
+
+.admin-header > div > p:last-child,
+.admin-muted {
+  color: #64748b;
+  font-size: 14px;
+}
+
+.admin-refresh-btn,
+.admin-primary-btn,
+.admin-secondary-btn,
+.admin-small-btn {
+  border: none;
+  border-radius: 8px;
+  padding: 11px 17px;
+  font-weight: 700;
+  transition: 0.2s;
+}
+
+.admin-refresh-btn,
+.admin-secondary-btn {
+  background: #e9edf5;
+  color: #263d75;
+}
+
+.admin-primary-btn {
+  background: #f97316;
+  color: white;
+}
+
+.admin-primary-btn:hover,
+.admin-refresh-btn:hover {
+  transform: translateY(-2px);
+  filter: brightness(0.96);
+}
+
+.admin-secondary-btn:hover {
+  background: #dbe3f0;
+}
+
+.admin-small-btn {
+  background: #fff0e3;
+  color: #c2410c;
+  padding: 8px 12px;
+  font-size: 12px;
+}
+
+.admin-danger-btn {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.admin-page button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.admin-loading {
+  padding: 80px 20px;
+  text-align: center;
+  color: #64748b;
+  font-size: 17px;
+}
+
+.admin-alert {
+  padding: 15px 17px;
+  border-radius: 9px;
+  margin-bottom: 22px;
+  line-height: 1.6;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+.admin-alert-error {
+  background: #fee2e2;
+  color: #991b1b;
+  border: 1px solid #fecaca;
+}
+
+.admin-alert-success {
+  background: #dcfce7;
+  color: #166534;
+  border: 1px solid #bbf7d0;
+}
+
+/* DASHBOARD TABS */
+.admin-tabs {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  border-bottom: 2px solid #e2e8f0;
+  margin-bottom: 32px;
+}
+
+.admin-tab {
+  padding: 13px 20px;
+  border: none;
+  background: transparent;
+  color: #64748b;
+  font-size: 14px;
+  font-weight: 700;
+  border-bottom: 3px solid transparent;
+  transition: 0.2s;
+}
+
+.admin-tab:hover {
+  color: #ea580c;
+}
+
+.admin-tab.active {
+  color: #ea580c;
+  border-bottom-color: #f97316;
+}
+
+/* DASHBOARD SECTIONS */
+.admin-section > h2 {
+  font-size: 24px;
+  color: #172554;
+  margin-bottom: 23px;
+}
+
+.admin-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  margin-bottom: 28px;
+}
+
+.admin-stat-card,
+.admin-panel {
+  background: #ffffff;
+  border: 1px solid #e5eaf2;
+  border-radius: 14px;
+  padding: 24px;
+  box-shadow: 0 7px 22px rgba(23, 37, 84, 0.055);
+}
+
+.admin-stat-card {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+  border-top: 4px solid #f97316;
+  transition: 0.2s;
+}
+
+.admin-stat-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(23, 37, 84, 0.1);
+}
+
+.admin-stat-card span {
+  color: #64748b;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.admin-stat-card strong {
+  font-size: 30px;
+  color: #172554;
+  overflow-wrap: anywhere;
+}
+
+.admin-stat-card small {
+  color: #64748b;
+  font-size: 12px;
+}
+
+.admin-stat-wide {
+  grid-column: span 2;
+}
+
+/* PANELS */
+.admin-panel {
+  margin-bottom: 26px;
+  min-width: 0;
+}
+
+.admin-panel h3 {
+  font-size: 19px;
+  color: #172554;
+  margin-bottom: 21px;
+}
+
+/* FORMS */
+.admin-form {
+  max-width: 850px;
+}
+
+.admin-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: #334155;
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 18px;
+  flex: 1;
+  min-width: 0;
+}
+
+.admin-form input,
+.admin-form textarea,
+.admin-form select {
+  width: 100%;
+  padding: 12px 13px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  outline: none;
+  color: #17233b;
+  background: white;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.admin-form input:focus,
+.admin-form textarea:focus,
+.admin-form select:focus {
+  border-color: #f97316;
+  box-shadow: 0 0 0 3px rgba(249, 115, 22, 0.1);
+}
+
+.admin-form textarea {
+  resize: vertical;
+}
+
+.admin-form-row {
+  display: flex;
+  gap: 18px;
+}
+
+.admin-form-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 7px;
+}
+
+/* TABLES */
+.admin-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  border-radius: 9px;
+}
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 13px;
+  min-width: 650px;
+}
+
+.admin-table th {
+  background: #172554;
+  color: #ffffff;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.admin-table th,
+.admin-table td {
+  padding: 15px 13px;
+  border-bottom: 1px solid #e8edf5;
+  vertical-align: middle;
+}
+
+.admin-table tbody tr:nth-child(even) {
+  background: #f8faff;
+}
+
+.admin-table tbody tr:hover {
+  background: #fff7ed;
+}
+
+.admin-table td {
+  color: #334155;
+}
+
+.admin-table td strong,
+.admin-table td small {
+  display: block;
+}
+
+.admin-table td small {
+  margin-top: 5px;
+  color: #64748b;
+  max-width: 220px;
+  overflow-wrap: anywhere;
+}
+
+/* STATUS */
+.admin-status {
+  display: inline-block;
+  padding: 6px 11px;
+  border-radius: 20px;
+  background: #fff0e3;
+  color: #c2410c;
+  font-size: 11px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.admin-action-group {
+  display: flex;
+  gap: 7px;
+  flex-wrap: wrap;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .admin-stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .admin-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 600px) {
+  .admin-page {
+    padding: 28px 15px;
+  }
+
+  .admin-header h1 {
+    font-size: 27px;
+  }
+
+  .admin-stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-stat-wide {
+    grid-column: auto;
+  }
+
+  .admin-form-row {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .admin-panel,
+  .admin-stat-card {
+    padding: 17px;
+  }
+
+  .admin-tab {
+    padding: 10px 12px;
+  }
+}

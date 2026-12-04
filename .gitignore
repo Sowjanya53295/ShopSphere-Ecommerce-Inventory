@@ -1,0 +1,104 @@
+﻿# ================================
+# JAVA / MAVEN
+# ================================
+**/target/
+**/*.class
+
+# ================================
+# NODE / REACT / VITE
+# ================================
+**/node_modules/
+**/dist/
+**/.vite/
+**/coverage/
+
+# ================================
+# SECRETS AND ENVIRONMENT FILES
+# ================================
+**/.env
+**/.env.*
+!**/.env.example
+**/*secrets*.properties
+**/*credentials*.properties
+**/*.pem
+**/*.key
+**/*.p12
+**/*.jks
+**/*.keystore
+
+# ================================
+# LOGS
+# ================================
+/logs/
+**/*.log
+/payment-startup.log
+
+# ================================
+# DATABASE BACKUPS
+# ================================
+/order_db_backup_before_idempotency.sql
+**/*backup*.sql
+**/*dump*.sql
+**/*.sql.gz
+**/*.sql.zip
+/database/**/catalogue-backup/
+/database/**/backups/
+
+# ================================
+# TEMPORARY BACKUPS
+# ================================
+**/*.before-*
+**/*.bak
+**/*.backup
+**/*.tmp
+
+# ================================
+# GENERATED ARCHIVES
+# ================================
+/frontend-source.zip
+
+# ================================
+# IDE FILES
+# ================================
+**/.idea/
+**/.settings/
+**/.classpath
+**/.project
+**/*.iml
+/.metadata/
+
+# ================================
+# OPERATING SYSTEM
+# ================================
+.DS_Store
+Thumbs.db
+
+# Local ShopSphere service-management scripts
+/scripts/payment-watchdog.ps1
+/scripts/run-payment-service.bat
+
+
+# Old frontend recovery backup
+/frontend/src_backup_before_final_update/
+
+# Historical and temporary backups
+**/*backup*
+**/*.backup*
+**/*.accidental-test-copy
+**/*damaged*.java
+**/*broken*.java
+
+# Local service logs
+**/logs/**
+**/*.log
+**/*.log.*
+**/*log*.txt
+**/*.gz
+
+# Local archives and generated files
+**/*.zip
+**/classpath.txt
+**/css-backup/
+
+# Never publish credential-generation utilities
+/backend/auth-service/GeneratePaymentSecret.java
