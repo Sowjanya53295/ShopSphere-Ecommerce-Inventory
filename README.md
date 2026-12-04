@@ -222,7 +222,11 @@ See the data integrity report for details.
 
 ## Project Status
 
-Core application development and major functional testing have been completed. Final regression testing, security verification, documentation and GitHub publication are part of the release preparation.
+Core application development, backend testing, frontend production build, and major functional testing have been completed.
+
+The project source code and documentation are published on GitHub.
+
+The application currently supports local development and uses simulated payment processing. Production deployment, real payment gateway integration, and additional security hardening remain future enhancements.
 
 ---
 
